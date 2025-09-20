@@ -1,0 +1,140 @@
+html, body{
+    background-color:rgb(251, 252, 251);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 10px
+
+.title{
+    display:flex;
+    flex-direction: row;
+}
+
+h1{
+    color: blue;
+    font-size: 40px;
+    text-align: Left;
+    margin: 20px;
+    padding: 20px 10px 10px 10px;
+    display: flex;
+}
+
+img{
+    width:100px;
+    height:100px;
+    float: left;
+}
+
+.navbar{
+    background-color: rgb(247, 211, 96);
+    margin: 10px;
+    margin-bottom:30px;
+    padding: 10px 20px;
+    display:flex;
+    flex-direction: row;
+    flex:wrap;
+    justify-content: space-around;
+}
+
+.header{
+    color: rgb(59, 9, 151);
+    font-size: 28px;
+    text-align:center; 
+    padding: auto 0;
+}
+
+.content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-row: repeat(4, auto);
+    margin: 10px;
+}
+
+.title-bar1{
+    background-color: rgb(59, 9, 151);
+    color: rgb(246, 247, 246);
+    font-size: 24px;
+    font-weight: 200;
+    height: 50px;
+    text-align: center;
+    grid-column: 1 / 2;
+    grid-row: 1 /2;
+}
+
+.table1{
+    background-color: rgb(235, 195, 243);
+    color:  rgb(59, 9, 151);
+    font-size: 18px;
+    text-align:start;
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+
+.title-bar2{
+    background-color: rgb(214, 99, 208);
+    color: rgb(246, 247, 246);
+    font-size: 24px;
+    font-weight: 200;
+    height: 50px;
+    text-align: center;
+    grid-column: 2 / 3;
+    grid-row:1 / 2;
+}
+
+.table2{
+    background-color:rgb(245, 244, 245);
+    color: rgb(41, 29, 54);
+    font-size: 18px;
+    text-align:start;
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+.title-bar3{
+    background-color: rgb(214, 99, 208);
+    color:rgb(245, 244, 245);
+    font-size: 24px;
+    font-weight: 200;
+    height: 50px;
+    text-align: center;
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+}
+
+.table3{
+    background-color: rgb(248, 247, 248);
+    color:  rgb(59, 9, 151);
+    font-size: 18px;
+    text-align:start;
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+}
+
+.title-bar4{
+    background-color:  rgb(59, 9, 151);
+    color: rgb(245, 244, 245);
+    font-size: 24px;
+    font-weight: 200;
+    height: 50px;
+    text-align: center;
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+}
+
+.table4{
+    background-color:  rgb(201, 185, 230);
+    color: rgb(41, 29, 54);
+    font-size: 18px;
+    text-align:start;
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+}
+@media (max-width: 600px) {
+    .header {
+        font-size:20px;
+    }
+    .content {
+        font-size: 16px;
+        display:block;
+        grid-column: 1;
+        grid-row: 8;
+    }
+}
