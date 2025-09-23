@@ -1,0 +1,84 @@
+body{
+    background-color:rgb(59, 9, 151);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:10px;
+    font-size:16px;
+}
+h1{
+    color: rgb(252, 252, 253);
+    font: size 2.5REM;;
+    text-align:Center;
+}
+.container{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 10px;
+    row-gap: 20px;
+    justify-content: space-between;
+    max-width:1000px;
+}
+.content-short, .content-long{
+    background-color: white;
+    border:3px solid rgb(73, 71, 68);
+    width:400px;
+    height:200px;
+}
+p{
+    color:rgb(59, 9, 151);
+    font: size 1rem;;
+    padding: 10px;
+}
+
+.box{
+    display:block;
+    float:right;
+    width:100px;
+    height:40px;
+    font-size:1.2rem;
+    font-weight:bold;
+    text-align:centre;
+    justify-content:center;
+}
+.box1{
+    background-color:rgb(214, 99, 208);
+    color:rgb(249, 246, 255);
+    text-align: center;
+}
+.box2{
+    background-color:rgb(211, 184, 255);
+    color:rgb(59, 9, 151);
+    text-align:center;
+}
+.box3{
+    background-color:rgb(252, 229, 24);
+    color:rgb(59, 9, 151);
+    text-align:center;
+}
+a{
+    font-size: 2rem;
+    color:white;
+}
+a:hover{
+    color:rgb(73, 71, 68);
+}
+
+@media screen and (max-width:992px) and (min-width:768px){
+    .container{
+        max-width:850px;
+        grid-template-columns:repeat(2, 1fr);
+        grid-template-rows:repeat(auto 200px);
+        .content-long{
+            width:830px;
+            max-width:850px;
+            grid-column: 1 /-1;
+        }
+    }
+}
+@media screen and (max-width:767px){
+    .container{
+        grid-template-columns:repeat(1, 1fr);
+        grid-template-rows:repeat(6, 200px);
+        gap:10px;
+    }
+}      
